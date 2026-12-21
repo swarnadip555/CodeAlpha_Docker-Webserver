@@ -2,6 +2,10 @@
 
 A containerized Nginx web server built following Docker production best practices: minimal Alpine image, non-root execution, read-only root filesystem support, and automated health checks.
 
+## Preview
+
+![Nginx Web Server in Docker](assets/preview.png)
+
 ## Project Structure
 
 ```text
@@ -11,6 +15,8 @@ A containerized Nginx web server built following Docker production best practice
 ├── nginx.conf          # Custom Nginx config on port 8080 with /health endpoint
 ├── html/
 │   └── index.html      # Static web page
+├── assets/
+│   └── preview.png     # Browser preview screenshot
 ├── .dockerignore       # Excludes non-runtime files from build context
 └── README.md
 ```
